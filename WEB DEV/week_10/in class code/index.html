@@ -1,0 +1,71 @@
+<html lang="en">  
+    <head>  
+        <title>
+            Three.js intro: Cube 
+        </title>
+
+        <!-- An address book -->
+        <script type="importmap">
+            {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+            }
+            }
+        </script>
+    </head>
+    <body>  
+        <script type="module">
+            // Open the box of 3D tools and call it 
+            import * as THREE from 'three';
+            // Grabs an extra object and moves it around with a mouse
+            import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+            // The platform where all the objects go
+            const scene = new THREE.Scene();
+
+            // The camera
+            const camera = new THREE.PerspectiveCamera(
+                75,                                      // how wide it can be seen 
+                window.innerWidth / window.innerHeight,  // the shape of the picture
+                0.1,                                     // closer than this is invisible
+                1000                                     // farther than this is invisible too
+            );
+
+            // draws what the camera sees
+            const renderer = new THREE.WebGLRenderer();
+            // make the image as big as the window
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            // Hang the drawing paper on the web page
+            document.body.appendChild(renderer.domElement);
+
+            // The SHAPE a box
+            const geometry = new THREE.BoxGeometry();
+            //  plain white  which doesn't need a lamp
+            const material = new THREE.MeshBasicMaterial({ color: 0xffffff });
+            // shape is a cube
+            const cube = new THREE.Mesh(geometry, material);
+            // adding the cube to the scene
+            scene.add(cube);
+
+            const ambientlight = new THREE.ambientlight({color: 0xFFFFFF, 1:THREE});
+            scene.ambientlight(cube);
+
+            // make it smaller/zoom out
+            camera.position.z = 5;
+
+            // Mouse interaction
+            const controls = new OrbitControls(camera, renderer.domElement);
+
+            // A flipbook: draw a page, change a tiny bit, draw again
+            function animate() {
+                requestAnimationFrame(animate);  // call the function
+                cube.rotation.x += 0.01;         // move the cube
+                cube.rotation.y += 0.01;         // spin
+                controls.update();               // let the mouse controls catch up
+                renderer.render(scene, camera);  // draw the picture!
+            }
+            animate();  
+        </script>
+    </body>
+</html>

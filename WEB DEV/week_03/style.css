@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    background-color: #0b0f19;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Portrait Canvas */
+.canvas {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    background-color: brown;
+    border: 2px solid lightsalmom;
+    border-radius: 8px;
+}
+
+/* Head Structure */
+.head {
+    position: absolute;
+    top: 60px;
+    left: 75px;
+    width: 150px;
+    height: 150px;
+    background-color: #1f2937;
+    border: 2px solid #00f0ff;
+    border-radius: 24px;
+}
+
+/*  Eye  */
+.eye {
+    position: absolute;
+    top: 45px;
+    left: 25px;
+    width: 100px;
+    height: 25px;
+    background-color: #00eeff27;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #161818;
+}
+
+/* neck */
+.neck {
+    position: absolute;
+    top: 208px;
+    left: 130px;
+    width: 40px;
+    height: 40px;
+    background-color: #111827;
+    border-left: 2px solid #00f0ff;
+    border-right: 2px solid #00f0ff;
+}
+
