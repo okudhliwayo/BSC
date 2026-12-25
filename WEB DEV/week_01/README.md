@@ -19,6 +19,10 @@ i figured the readability with the red text would be poor so i changed it in my 
 }
 ```
 
-<img src="./images/LIGHTCORAL.png>" alt="ITERATION_2" width="300>
+<img src="./images/LIGHTCORAL.png" alt="ITERATION_2" width="300">
+
+
+I proceeded to make the text slightl bigger to imrpove readibility as well
+
 
 
