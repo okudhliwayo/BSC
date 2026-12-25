@@ -5,5 +5,20 @@ The aim of this task was to explore the fundamentals of HTML and CSS, particular
 
 ## Concept and design intention
 
-I decided to use my own song called 'ANGIKWAZI' as a basis for the task. As a musician I was interested in exploring how lyrics can be comunicated visually and how typography could contribute to the expression of a song beyond just audip
+I decided to use my own song called 'ANGIKWAZI' as a basis for the task. As a musician I was interested in exploring how lyrics can be comunicated visually and how typography could contribute to the expression of a song beyond just audio
+
+<img src="./images/ITERATION 1.png" alt="ITERATION_1" width="300"> 
+
+for the first iteration i wanted to experiment with consistent colours and patterns that i would likely use relating to the final website. I used dirrent fonts, colours and letter spacing to emphasise particular words or phrases, kind of replicating how theyd be delivered in the song
+
+i figured the readability with the red text would be poor so i changed it in my second iteration to light coral
+
+```css
+.question {
+    color: lightcoral; 
+}
+```
+
+<img src="./images/LIGHTCORAL.png>" alt="ITERATION_2" width="300>
+
 
