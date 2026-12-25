@@ -208,8 +208,8 @@ I noticed the yellow circle that was supposed to be in the middle of the vinyl w
   ```css
   .label {
   position: absolute;
-  top: 177.5px;
-  left: 326.5px;
+  top: 50%;
+  left: 50%;
   transform: translate(-50%, -50%); /*position to be relative to the record*/
   ```
 
