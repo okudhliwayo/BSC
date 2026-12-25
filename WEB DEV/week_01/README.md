@@ -22,7 +22,20 @@ i figured the readability with the red text would be poor so i changed it in my 
 <img src="./images/LIGHTCORAL.png" alt="ITERATION_2" width="300">
 
 
-I proceeded to make the text slightl bigger to imrpove readibility as well
+I proceeded to adjust the text size imrpove readibility as well
+
+```css
+.question {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+.irresistable {
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+```
+
+<img src="./images/iteration3.png" alt="ITERATION_3" width="300">
 
 
 

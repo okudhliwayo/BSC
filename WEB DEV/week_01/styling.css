@@ -28,12 +28,12 @@ p {
 
 /* Emphasised lyric */
 .question {
-    font-size: 40px;
-    letter-spacing: 10px;
+    font-size: 32px;
+    letter-spacing: 2px;
     color: lightcoral; 
 }
 .irresistable {
-    font-size: 60px;
-    letter-spacing: 5px;
+    font-size: 40px;
+    letter-spacing: 2px;
     color: #d4a373;
 }
