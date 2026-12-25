@@ -57,7 +57,11 @@ I then added an image of the songs cover art to accompany the lyrics, and added 
 
 <img src="./images/OUTCOME.png" alt="ITERATION_4" width="400">
 
+Reflection
+What I found interesting about this task was the balance between creative expression and accessibility. Initially, I was more concerned with how the lyrics looked than how easily someone could read them. The second version allowed me to retain the original artistic intention whilst making the content easier to engage with. It made me more aware of how seemingly small design decisions can affect someone's experience of a website.
 
+## **AI Declaration**
+*No AI was used for this week. All code, concept and visual direction were my own.*
 
 
 
