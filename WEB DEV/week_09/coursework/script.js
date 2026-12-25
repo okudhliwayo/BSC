@@ -1,8 +1,8 @@
-// gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrollTrigger);
 
-// gsap.to(".record",{
-//     x: 150,
-//     duration: 2
+gsap.to(".record",{
+  x: 150,
+  duration: 2
 //     rotation: 180,
 //     ScrollTrigger: {
 //         trigger: ".card",
@@ -11,6 +11,4 @@
 //         scrub: true,
 //         markers: true
 //     }
-// });
-
-console.log(gsap);
+});

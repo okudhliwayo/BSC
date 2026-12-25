@@ -174,9 +174,29 @@ i wasn't 100% confident tackling it in tandum
 ```
 
 *javascript*
+
+## Initial GSAP experiement
+
 ```javascript
 gsap.registerPlugin(ScrollTrigger);
+
+gsap.to(".record",{
+  x: 150,
+  duration: 2
+});
 ```
+I started off with a simple animation moving the vinyl 150 pixels to the right over a durtion of 2 seconds. I wanted to test whether i could animate the existing CSS genertaed object befpre introducing scroll based interaction
+
+### Animation issue
+
+<img src="./assets/FAILED IMAGE.png" alt="FAILED" width="400">
+
+I noticed the yellow circle that was supposed to be in the middle of the vinyl was misplaced/stuck in place. I mustve created the centre label as a seperate html element rather than nesting it in the record. GSAP only animated the rest of the record and its child elements
+
+### Fixed HTML
+
+
+
 
 
 
