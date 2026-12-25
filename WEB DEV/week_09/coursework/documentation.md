@@ -195,6 +195,26 @@ I noticed the yellow circle that was supposed to be in the middle of the vinyl w
 
 ### Fixed HTML
 
+```html
+<div class="record" aria-hidden="true">
+      <div class="groove groove-1"></div>
+      <div class="groove groove-2"></div>
+      <div class="groove groove-3"></div>
+      <div class="groove groove-4"></div>
+        <div class="label" aria-hidden="true"></div>
+    </div>
+  ```
+
+  ```css
+  .label {
+  position: absolute;
+  top: 177.5px;
+  left: 326.5px;
+  transform: translate(-50%, -50%); /*position to be relative to the record*/
+  ```
+
+  I moved the centre label inside the record element and adjusted the positioning in CSS
+  This helped me understand the relationships between parent and child elements a little better, especially when animating objects made up of these multiple elements
 
 
 
