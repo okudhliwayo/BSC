@@ -216,6 +216,10 @@ I noticed the yellow circle that was supposed to be in the middle of the vinyl w
   I moved the centre label inside the record element and adjusted the positioning in CSS
   This helped me understand the relationships between parent and child elements a little better, especially when animating objects made up of these multiple elements
 
+## Adjusted scene
+<video src="./assets/AMENDED.mov" width="600" autoplay loop muted controls></video>
+
+
 
 
 

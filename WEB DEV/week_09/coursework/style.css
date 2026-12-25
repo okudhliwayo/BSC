@@ -19,8 +19,10 @@
 }
 
 body {
-  min-height: 100vh;
-  display: grid;
+  /* min-height: 100vh;
+  display: grid; */
+  min-height: 200vh;
+  display: block;
   place-items: center;   /* centres the card both ways */
   background: var(--page);
 }
@@ -33,6 +35,7 @@ body {
   flex-shrink: 0;
   background: var(--navy);
   border-radius: 10px;
+  margin: 0 auto;
 }
 
 /* Record  */
