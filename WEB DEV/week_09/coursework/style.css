@@ -19,23 +19,20 @@
 }
 
 body {
-  /* min-height: 100vh;
-  display: grid; */
-  min-height: 200vh;
-  display: block;
-  place-items: center;   /* centres the card both ways */
+  min-height: 300vh;
+  display: block; 
   background: var(--page);
 }
 
 
 .card {
-  position: relative;
+  position: sticky;
+  top: 50px;
+  margin: 0 auto;
   width: 632px;
   height: 474px;
-  flex-shrink: 0;
   background: var(--navy);
   border-radius: 10px;
-  margin: 0 auto;
 }
 
 /* Record  */
@@ -117,3 +114,4 @@ h1 {
   text-transform: uppercase; 
   color: var(--cream);
 }
+

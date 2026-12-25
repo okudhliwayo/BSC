@@ -1,15 +1,12 @@
-gsap.registerPlugin(scrollTrigger);
+gsap.registerPlugin(ScrollTrigger);
 
 gsap.to(".record", {
     x: 150,
-    ease: "none",
-    scrollTrigger: {
+    ScrollTrigger: {
         trigger: ".card",
         start: "top top",
-        end: "+=500",
+        end: "bottom bottom",
         scrub: true,
-        pin: true,
         markers: true
-
-     }
+    }
 });
