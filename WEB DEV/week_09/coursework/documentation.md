@@ -219,6 +219,36 @@ I noticed the yellow circle that was supposed to be in the middle of the vinyl w
 ## Adjusted scene
 <video src="./assets/AMENDED.mov" width="600" autoplay loop muted controls></video>
 
+## Scroll Trigger
+I explored how the scrub property links the progress of an animation to the user's scroll position. I also used markers to visualise where the animation begins and ends
+
+``` javascript
+gsap.to(".record", {
+    x: 150,
+    ease: "none",
+    scrollTrigger: {
+        scrub: true,
+        markers: true
+    }
+});
+```
+
+<img src="./assets/markers.png" alt="FAILED" width="400">
+
+I increased the height of the page to create enough scrolling space and used sticky positioning to keep the composition visible while scrolling.
+
+```css
+
+body {
+  min-height: 300vh;
+  display: block; 
+}
+
+````
+
+This experiment was intended to establish the basic interaction before introducing more complex animations, such as rotation and the gradual reveal of the tracklist
+
+<video src="./assets/SCROLL WORKING.mov" width="600" autoplay loop muted controls></video>
 
 
 
