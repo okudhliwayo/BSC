@@ -244,13 +244,22 @@ body {
   display: block; 
 }
 
-````
+```
 
 This experiment was intended to establish the basic interaction before introducing more complex animations, such as rotation and the gradual reveal of the tracklist
 
 <video src="./assets/SCROLL WORKING.mov" width="600" autoplay loop muted controls></video>
 
+Luckily the motion behaves as intended and I found this task particularly useful because it allowed me to explore how I could bring my Figma designs to life beyond just recreating them in HTML and CSS. One thing I hadn't really considered before was how something could look visually correct but behave completely differently once animated, as I discovered with the centre label of the vinyl.
 
+I've decided to keep the animation fairly simple for this weekly task, as I would like to explore GSAP further within my final portfolio website. This will include experimenting with rotation, revealing the individual tracks and using scrolling as a way of telling a story rather than just navigating a page
+
+
+### **AI Declaration**
+
+*I used Claude and ChatGPT to support the technical development and documentation of this task. Claude was used to assist with translating my Figma design into HTML and CSS, while ChatGPT was used to explore GSAP and ScrollTrigger, troubleshoot errors and explain how different parts of the code functioned*
+
+*All other sections of code were written independently. The concept, visual direction and design decisions were my own*
 
 
 
