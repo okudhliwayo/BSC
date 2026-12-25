@@ -8,7 +8,7 @@ The aim of this task was to explore the fundamentals of HTML and CSS, particular
 I decided to use my own song called 'ANGIKWAZI' as a basis for the task. As a musician I was interested in exploring how lyrics can be comunicated visually and how typography could contribute to the expression of a song beyond just audio
 
 ## ITERATION 1
-<img src="./images/ITERATION 1.png" alt="ITERATION_1" width="300"> 
+<img src="./assets/ITERATION 1.png" alt="ITERATION_1" width="300"> 
 
 for the first iteration i wanted to experiment with consistent colours and patterns that i would likely use relating to the final website. I used dirrent fonts, colours and letter spacing to emphasise particular words or phrases, kind of replicating how theyd be delivered in the song
 
@@ -22,7 +22,7 @@ i figured the readability with the red text would be poor so i changed it in my 
 }
 ```
 
-<img src="./images/LIGHTCORAL.png" alt="ITERATION_2" width="300">
+<img src="./assets/LIGHTCORAL.png" alt="ITERATION_2" width="300">
 
 
 ## ITERATION 3
@@ -39,7 +39,7 @@ I proceeded to adjust the text size imrpove readibility as well
 }
 ```
 
-<img src="./images/iteration3.png" alt="ITERATION_3" width="300">
+<img src="./assets/iteration3.png" alt="ITERATION_3" width="300">
 
 ## ITERATION 4
 
@@ -55,7 +55,7 @@ I then added an image of the songs cover art to accompany the lyrics, and added 
             width="300">
 ```
 
-<img src="./images/OUTCOME.png" alt="ITERATION_4" width="400">
+<img src="./assets/OUTCOME.png" alt="ITERATION_4" width="400">
 
 Reflection
 What I found interesting about this task was the balance between creative expression and accessibility. Initially, I was more concerned with how the lyrics looked than how easily someone could read them. The second version allowed me to retain the original artistic intention whilst making the content easier to engage with. It made me more aware of how seemingly small design decisions can affect someone's experience of a website.
