@@ -1,7 +1,7 @@
 # Week 1
 ## Brief :  *Anatomy of a webpage*
 
-The aim of this task was to explore the fundamentals of HTML and CSS, particularly how typography and the arrangement of text can influence the way information is communicated on a webpage. The task also involved revisiting the original design with greater consideration for readability and accessibility.
+*The aim of this task was to explore the fundamentals of HTML and CSS, particularly how typography and the arrangement of text can influence the way information is communicated on a webpage. The task also involved revisiting the original design with greater consideration for readability and accessibility.*
 
 ## Concept and design intention
 
