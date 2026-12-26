@@ -25,5 +25,9 @@ I nested two div elements within one another, using a dashed border on the outer
   <div class="rays">
         <div class="sun"></div>
     </div>
-````
+
+There wasn't anything particularly challenging about this week's task in terms of technical complexity.  it did however give me some food for thought regarding how an idea or brief can be interpreted. I found that moving away from a more literal interpretation of a self portrait allowed me to create something that felt more personal despite being visually much simpler. It was a useful reminder that the creative thinking behind an outcome can be just as important as its technical execution
+
+## **AI Declaration**
+*No AI was used for this week. All code, concept and visual direction were my own.*
 
