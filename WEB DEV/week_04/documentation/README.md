@@ -10,16 +10,23 @@ I began creating a desktop frame with a width of 1440px and applying 12 column l
 <img src="./assets/COLUMNS.png" width="400">
 
 
-i wanted to explore how my interests in music and possibky creative computing could exist in one portfolio
+i wanted to explore how my interests in music and possibly creative computing could exist in one portfolio
 
+I used the columns to guide placements of shapes on what would be the homepage of the website
 
+### FIGMA DESIGN INTERACTIVITY
+<img src="./assets/FIGMA1.png" width="400">
 
+for now, the only ineteraction I have added was for the individual releases which would lead to links on various streaming platforms. Additonally the top right page headers wpuld lead to different pages of the webpage, including the weekly tasks.
 
-Responsive layout
-To explore how the design could translate across different screen sizes, I adapted the desktop layout into a four-column mobile version. This involved reconsidering the placement, scale and arrangement of elements within a more limited space.
+the interactions themselves don't necessarily lead to any external links but rather to the mobile frame. I just used it to demonstrate the utility of navigation
 
-Insert desktop and mobile designs side by side.
-3. Reflection
-Although I don't necessarily envision my final portfolio following a conventional column-based layout, this exercise was useful in understanding how websites are structured. It also made me more conscious of spacing and alignment as intentional design decisions, rather than simply placing elements where they look visually appealing.
+### FIGMA DESIGN WITHOUT COLUMNS
+<img src="./assets/FIGMA2.png" width="400">
 
-I would like to carry some of these principles into my final website whilst allowing myself more creative freedom in how the content is presented.
+This is the what the proposed design would look like without the columns. Additionally for the webiste I want to expand and translate across different screens and potentially adapt  a four column system, as i found the columsn more useful than i anticipated, and using it it in different resolutions will make placement reconsiderations more manageable.
+
+<a href="https://www.figma.com/design/tSp9JZJlrxfEkWPfnhHoYh/WEBPAGE-DESIGN?node-id=0-1&t=tAnBKv9pP8ncrfYD-1">Link to FIGMA</a>
+
+## **AI Declaration**
+*No AI was used for this week. All code, concept and visual direction were my own.*
